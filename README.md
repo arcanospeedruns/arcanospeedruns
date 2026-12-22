@@ -1,4 +1,4 @@
-![Carlos Gouveia, desenvolvedor full stack, com base em dados e produto](banner.svg)
+![Carlos Gouveia, desenvolvimento, dados e produto](banner.svg)
 
 Desenvolvo com Python, SQL, React e TypeScript, e já trabalhei com análise de dados e produto. Sou formado em Análise e Desenvolvimento de Sistemas e curso Ciência da Computação na PUC-SP.
 

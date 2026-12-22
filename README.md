@@ -1,32 +1,32 @@
-## Carlos Gouveia
+![Carlos Gouveia](banner.svg)
 
-Profissional de produto com base técnica em dados e desenvolvimento. Tenho experiência
-em definição de KPIs, levantamento de requisitos, documentação de regras de negócio e
-coordenação de equipes em metodologia ágil, atuando em inglês com times internacionais.
+Estudo Ciência da Computação na PUC-SP e sou formado em Análise e Desenvolvimento de Sistemas. Agora estou construindo um sistema de ponto de venda em Python e PostgreSQL.
 
-Estudo Ciência da Computação na PUC-SP. Sou formado em Análise e Desenvolvimento de
-Sistemas e tenho formação técnica em Design Gráfico.
+### Tecnologias
 
-Busco uma posição de estágio ou júnior em gestão de produto (Product Manager ou Product Owner).
-
-**Portfólio:** [carlosgouveia.is-a.dev](https://carlosgouveia.is-a.dev)
-
-### Experiência em produto
-
-- **Analista de Produto e Dados (OrderHub):** definição dos KPIs do produto e da operação, relatórios para a liderança e documentação de regras de negócio.
-- **Gerente de Projetos (BlazingBoost):** coordenação de 2 equipes de 6 pessoas atendendo 30 clientes simultâneos, com levantamento de requisitos e gestão de entregas.
-- **Analista de Dados (Cignamed):** unificação de três bases de um estudo clínico, reduzindo um processo de 2 meses para 2 minutos, e dashboards de apoio à decisão.
+![Python](https://img.shields.io/badge/Python-22252B?style=for-the-badge&logo=python&logoColor=5A9FD4)
+![TypeScript](https://img.shields.io/badge/TypeScript-22252B?style=for-the-badge&logo=typescript&logoColor=4A9AE8)
+![JavaScript](https://img.shields.io/badge/JavaScript-22252B?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-22252B?style=for-the-badge&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-22252B?style=for-the-badge&logo=fastapi&logoColor=14B8A6)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-22252B?style=for-the-badge&logo=postgresql&logoColor=7C9CF5)
+![Docker](https://img.shields.io/badge/Docker-22252B?style=for-the-badge&logo=docker&logoColor=2496ED)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-22252B?style=for-the-badge&logo=githubactions&logoColor=5AA9FF)
+![pytest](https://img.shields.io/badge/pytest-22252B?style=for-the-badge&logo=pytest&logoColor=0A9EDC)
+![BigQuery](https://img.shields.io/badge/BigQuery-22252B?style=for-the-badge&logo=googlebigquery&logoColor=669DF6)
 
 ### Projetos
 
-- **[Internações no SUS, 2015–2023](https://github.com/arcanospeedruns/datasus-analise)**: análise de 107 milhões de internações do SIH/SUS no BigQuery, com tratamento de problemas de qualidade da base e dashboard em Power BI.
+**[PDV Full Stack](https://github.com/arcanospeedruns/pdv-fullstack)** (em desenvolvimento)<br>
+Ponto de venda com API em FastAPI e PostgreSQL. Já tem produtos e estoque; caixa, vendas e a tela em React são os próximos passos.
 
-### Competências
+**[Animablocos](https://github.com/arcanospeedruns/tcc)** (TCC, em equipe)<br>
+Editor visual em JavaScript que transforma blocos em animação 2D.
 
-- **Produto:** KPIs e métricas, levantamento de requisitos, regras de negócio, documentação funcional, Scrum
-- **Dados:** Python (pandas), SQL, BigQuery, Power BI, Excel avançado
-- **Ferramentas:** Notion, Figma, Git
+**[Internações no SUS](https://github.com/arcanospeedruns/datasus-analise)**<br>
+Análise de 107 milhões de internações com SQL no BigQuery, Python e Power BI.
 
 ### Contato
 
-[LinkedIn](https://linkedin.com/in/carloslnly) · carlosgouveia.pm@gmail.com
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-22252B?style=for-the-badge)](https://linkedin.com/in/carloslnly)
+[![Email](https://img.shields.io/badge/Email-22252B?style=for-the-badge)](mailto:arcanospeedruns@gmail.com)

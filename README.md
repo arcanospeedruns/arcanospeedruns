@@ -15,7 +15,7 @@ Estudo Ciência da Computação na PUC-SP e sou formado em Análise e Desenvolvi
 ### Projetos
 
 **[PDV Full Stack](https://github.com/arcanospeedruns/pdv-fullstack)** (em desenvolvimento)<br>
-Ponto de venda com API em FastAPI e PostgreSQL. Já tem produtos e estoque; caixa, vendas e a tela em React são os próximos passos.
+Ponto de venda com API em FastAPI e PostgreSQL. Já tem produtos, estoque, caixa e vendas; a tela em React é o próximo passo.
 
 **[Animablocos](https://github.com/arcanospeedruns/tcc)** (TCC, em equipe)<br>
 Editor visual em JavaScript que transforma blocos em animação 2D.

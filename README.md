@@ -23,6 +23,9 @@ Editor visual em JavaScript que transforma blocos em animação 2D.
 **[Internações no SUS](https://github.com/arcanospeedruns/datasus-analise)**<br>
 Análise de 107 milhões de internações com SQL no BigQuery, Python e Power BI.
 
+**[Site pessoal](https://carlosgouveia.is-a.dev)**<br>
+Portfólio em português e inglês, em HTML, CSS e JavaScript, com animações desenhadas em canvas.
+
 ### Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-22252B?style=for-the-badge)](https://linkedin.com/in/carloslnly)

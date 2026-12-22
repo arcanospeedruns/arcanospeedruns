@@ -4,16 +4,16 @@ Desenvolvo com Python, SQL, React e TypeScript. Sou formado em Análise e Desenv
 
 ### Tecnologias
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
+![Python](https://img.shields.io/badge/Python-22252B?style=for-the-badge&logo=python&logoColor=5A9FD4)
+![TypeScript](https://img.shields.io/badge/TypeScript-22252B?style=for-the-badge&logo=typescript&logoColor=4A9AE8)
+![JavaScript](https://img.shields.io/badge/JavaScript-22252B?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-22252B?style=for-the-badge&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-22252B?style=for-the-badge&logo=fastapi&logoColor=14B8A6)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-22252B?style=for-the-badge&logo=postgresql&logoColor=7C9CF5)
+![Docker](https://img.shields.io/badge/Docker-22252B?style=for-the-badge&logo=docker&logoColor=2496ED)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-22252B?style=for-the-badge&logo=githubactions&logoColor=5AA9FF)
+![pytest](https://img.shields.io/badge/pytest-22252B?style=for-the-badge&logo=pytest&logoColor=0A9EDC)
+![BigQuery](https://img.shields.io/badge/BigQuery-22252B?style=for-the-badge&logo=googlebigquery&logoColor=669DF6)
 
 ### Projetos
 
@@ -28,5 +28,5 @@ Análise de 107 milhões de internações com SQL no BigQuery, Python e Power BI
 
 ### Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/carloslnly)
-[![Email](https://img.shields.io/badge/Email-12372A?style=for-the-badge)](mailto:arcanospeedruns@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-22252B?style=for-the-badge)](https://linkedin.com/in/carloslnly)
+[![Email](https://img.shields.io/badge/Email-22252B?style=for-the-badge)](mailto:arcanospeedruns@gmail.com)

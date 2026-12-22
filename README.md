@@ -1,6 +1,6 @@
 # Carlos Gouveia
 
-Estudo Ciência da Computação na PUC-SP e sou formado em Análise e Desenvolvimento de Sistemas. Agora estou construindo um sistema de ponto de venda em Python e PostgreSQL.
+Estudo Ciência da Computação na PUC-SP e sou formado em Análise e Desenvolvimento de Sistemas.
 
 ### Tecnologias
 

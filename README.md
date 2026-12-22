@@ -1,6 +1,6 @@
-![Carlos Gouveia, desenvolvimento, dados e produto](banner.svg)
+![Carlos Gouveia](banner.svg)
 
-Desenvolvo com Python, SQL, React e TypeScript, e já trabalhei com análise de dados e produto. Sou formado em Análise e Desenvolvimento de Sistemas e curso Ciência da Computação na PUC-SP.
+Estudo Ciência da Computação na PUC-SP e sou formado em Análise e Desenvolvimento de Sistemas. Agora estou construindo um sistema de ponto de venda em Python e PostgreSQL.
 
 ### Tecnologias
 
